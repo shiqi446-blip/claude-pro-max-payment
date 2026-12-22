@@ -83,7 +83,7 @@ Claude 的三种付款都由 Stripe 收款，提交卡片时会同时核对四�
 
 Pink Card 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa），运营方 Pink Wallet Technology Inc. 是加拿大本地金融科技公司，持加拿大 FINTRAC MSB 登记（编号 C100001073，可在 [FINTRAC 官方查询页](https://fintrac-canafe.canada.ca/msb-esm/reg-eng) 核对），PinkWallet 也有 [iOS App](https://apps.apple.com/us/app/id6756553472)。它不是 Anthropic 的官方渠道，只是上表里的一种。
 
-流程：在 [pinkcard.cc](https://pinkcard.cc/) 选面值 → 支付宝扫码付款 → 约 1–2 分钟后卡号、有效期、CVV 发到邮箱 → 到 claude.ai 的 Settings → Billing 选档位绑卡，只提交一次。余额不够时在同一张卡上续充，付款后 5–10 分钟内到卡，卡号不变，Claude 那边不用重新绑。
+流程：在 [pinkcard.cc](https://pinkcard.cc/?s=github&c=gh02) 选面值 → 支付宝扫码付款 → 约 1–2 分钟后卡号、有效期、CVV 发到邮箱 → 到 claude.ai 的 Settings → Billing 选档位绑卡，只提交一次。余额不够时在同一张卡上续充，付款后 5–10 分钟内到卡，卡号不变，Claude 那边不用重新绑。
 
 费用（照官网写）：
 
@@ -115,7 +115,7 @@ Pink Card 是 PinkWallet 旗下的美元预付虚拟卡（Mastercard / Visa）�
 是一回事。Ultra 每月 $200（不含税），就是原来的 Max 20x，老订户自动转过去、价格不变；Max 就是原来的 5x，每月 $100。两档都只能按月付。
 
 **Claude 绑卡被拒，提示 card declined 是什么原因？**
-declined 是统一结果，不区分原因。国内用户最常见的是发卡行国家不被接受，其次是账单地址和网络出口地区不一致，最后才是余额不够「标价 + 税」。逐项核对后只再提交一次，详细排查见 [Claude 绑卡被拒怎么办](https://pinkcard.cc/ai-tips/claude-bind-card/)。
+declined 是统一结果，不区分原因。国内用户最常见的是发卡行国家不被接受，其次是账单地址和网络出口地区不一致，最后才是余额不够「标价 + 税」。逐项核对后只再提交一次，详细排查见 [Claude 绑卡被拒怎么办](https://pinkcard.cc/ai-tips/claude-bind-card/?s=github&c=gh02)。
 
 **订了 Max，Claude Code 还要另外付钱吗？**
 不用。Pro、Max、Ultra 都包含 Claude Code。只有用 API Key 调模型、或订阅额度用完后开了用量额度，才是另外的账单。
