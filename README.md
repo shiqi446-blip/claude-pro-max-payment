@@ -1,3 +1,5 @@
+> 📚 本文精简版与其他 AI 订阅付款教程见合集站 [AI 订阅海外付款教程](https://shiqi446-blip.github.io/)（本篇：[网页版](https://shiqi446-blip.github.io/claude-pro-max-payment/)）
+
 # Claude Pro / Max / Ultra 国内怎么付款：官方只收银行卡，Max 20x 已改名 Ultra，三档怎么选、绑卡被拒怎么查（2026-12 复查）
 
 > 核实日期：2026-12-19（北京时间）。价格、规则以各服务官方页面为准，可能随时调整。
